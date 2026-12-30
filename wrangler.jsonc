@@ -2,7 +2,6 @@
   // Musicphile landing page — Cloudflare Workers with static assets.
   // No Worker script is needed: everything in ./public is served as-is.
   // Docs: https://developers.cloudflare.com/workers/static-assets/
-  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "musicphile",
   "compatibility_date": "2026-12-29",
   "assets": {

@@ -609,6 +609,10 @@ svg {
   color: var(--ink-muted-80);
 }
 
+.step .text-link {
+  white-space: nowrap;
+}
+
 .gate {
   margin-top: 64px;
   padding: 32px;
@@ -1209,8 +1213,9 @@ svg {
     font-size: 28px;
   }
 
+  /* Fluid so the longest line (/Applications/MusicPhile.app) never breaks mid-word */
   .command code {
-    font-size: 13px;
+    font-size: clamp(10.5px, 3.75vw, 13px);
   }
 
   .copy-btn {
